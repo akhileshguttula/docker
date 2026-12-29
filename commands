@@ -1,0 +1,5 @@
+sudo usermod -aG docker $USER 
+
+
+docker run -d --name container_name -p 80:80 container image 
+
